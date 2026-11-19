@@ -34,3 +34,8 @@ To connect to a SitecoreAI environment, copy `.env.remote.example` to `.env.loca
 and fill it in from the Developer settings of your environment. `.env.local` is
 ignored by git. See the
 [Content SDK documentation](https://doc.sitecore.com/sai/en/developers/content-sdk/sitecore-content-sdk-for-sitecoreai.html).
+
+## License
+
+See `LICENSE`. Part of the code comes from other projects under other licenses, in
+particular the Apache-2.0 licensed Sitecore starter. See `THIRD_PARTY_NOTICES.md`.
