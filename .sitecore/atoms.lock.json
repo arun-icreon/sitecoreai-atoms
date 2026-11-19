@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated": "2026-11-19T21:13:48.041Z",
+  "generated": "2026-11-19T21:14:59.528Z",
   "atoms": {
     "Button": {
       "hash": "812ed2d76a8b9bc269126630172f084074180a1b5e5a5d686b3d490993cff861"
@@ -21,7 +21,10 @@
       "hash": "e3d21c5e1ddfa14d4ebd43687ffba21185b112f8e078310a66bd2ef1fe44e446"
     },
     "Badge": {
-      "hash": "7d9efbc0c6a6cc006d85f546e18526e1cfacda1a1f4cb19531892491397ad697"
+      "hash": "3e6c9b9d86b963ce5604c6fdc6e814b33b2f2825f3f5fa3d958dbdfcad93fd0e"
+    },
+    "Card": {
+      "hash": "215d5f72fc29244d1d4837934d2532274f276da618b1c66e1ebbab85b846734b"
     }
   }
 }

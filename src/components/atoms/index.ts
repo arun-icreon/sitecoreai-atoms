@@ -4,3 +4,5 @@ export { paragraphCatalogDefinition } from "./paragraph/paragraph.schema";
 export { imageCatalogDefinition } from "./image/image.schema";
 export { numberCatalogDefinition } from "./number/number.schema";
 export { containerCatalogDefinition } from "./container/container.schema";
+export { badgeCatalogDefinition } from "./badge/badge.schema";
+export { cardCatalogDefinition } from "./card/card.schema";

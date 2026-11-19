@@ -18,6 +18,7 @@ git checkout part-2-badge
 | `part-1-starter` | The untouched atoms starter, with an empty catalog and registry |
 | `part-2-badge` | A Badge atom in a single file, `src/atoms/index.tsx`, plus its lock file |
 | `part-3-content-kit` | All six Content Kit atoms installed with shadcn, with the fixes the install needs, and the Badge merged into the Content Kit files |
+| `part-4-folders` | The Badge moved into the Content Kit layout (`src/components/atoms/<name>/`), plus a new Card atom with a slot |
 
 More tags are added as the series goes on: installing Content Kit atoms, organizing
 atoms in folders, and using AI skills.
