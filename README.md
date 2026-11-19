@@ -38,9 +38,5 @@ ignored by git. See the
 ## License
 
 The repository is licensed under [`LICENSE`](LICENSE). Part of the code comes from other
-projects under other licenses:
-
-- [`LICENSE`](LICENSE): the license of this repository.
-- [`LICENSE-APACHE-2.0.txt`](LICENSE-APACHE-2.0.txt): the Apache-2.0 text, for the Sitecore Content SDK starter.
-- [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md): where the other code comes from (the Sitecore starter, the
-  Content Kit atoms and shadcn/ui), and what license each one has.
+projects under other licenses. See [`licenses/THIRD_PARTY_NOTICES.md`](licenses/THIRD_PARTY_NOTICES.md) for where
+each part comes from and what license it has.

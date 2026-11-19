@@ -1,14 +1,14 @@
 # Third-party notices
 
-This repository contains code from other projects. The root `LICENSE` file is the
-license of the repository itself. The code below keeps its own license.
+This repository contains code from other projects. The `LICENSE` file in the root of the
+repository is the license of the repository itself. The code below keeps its own license.
 
 ## Sitecore Content SDK starter (Apache-2.0)
 
 The project was scaffolded with `npx create-content-sdk-app@beta.atoms`, Sitecore's
 Content SDK starter for Next.js. The starter's `package.json` declares the license
 Apache-2.0 and Sitecore Corporation as the author. The license text is in
-[`LICENSE-APACHE-2.0.txt`](LICENSE-APACHE-2.0.txt); it is the copy that ships in
+[`Apache-2.0.txt`](Apache-2.0.txt); it is the copy that ships in
 the `@sitecore-content-sdk/nextjs` package.
 
 The starter's files have been changed in this repository, for example
