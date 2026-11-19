@@ -30,7 +30,13 @@ export default defineCliConfig({
   },
   componentMap: {
     paths: ['src/components'],
-    exclude: ['src/components/content-sdk/*'],
+    exclude: [
+      'src/components/content-sdk/*',
+      'src/components/atoms/**',
+      'src/components/components/**',
+      'src/components/lib/**',
+      '**/*.schema.ts',
+    ],
   },
 });
 
