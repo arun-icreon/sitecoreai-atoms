@@ -7,6 +7,9 @@ import { defineConfig } from '@sitecore-content-sdk/nextjs/config';
  * Design-token theming is controlled by `theming.mode` (`none` | `site`). Default is `none`.
  */
 export default defineConfig({
+  theming: {
+    mode: 'site',
+  },
   redirects: {
     // Locale prefix strategy for App Router redirect targets, matching next-intl's
     // `localePrefix` in src/i18n/routing.ts. `as-needed` keeps the default locale bare
