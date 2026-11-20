@@ -6,6 +6,9 @@ Content SDK Next.js App Router starter (`npx create-content-sdk-app@beta.atoms`)
 > The atoms feature is in Early Access and the packages are beta, so details
 > may change. Scaffolded from Sitecore's Content SDK starter (Apache-2.0).
 
+> The code and the text in this repository were written with AI assistance
+> (Claude Code), as described in the blog series.
+
 Each part of the series is a tag. Check one out to see the project exactly as it
 was at that point:
 
