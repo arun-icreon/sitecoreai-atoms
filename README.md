@@ -22,6 +22,7 @@ git checkout part-2-badge
 | `part-2-badge` | A Badge atom in a single file, `src/atoms/index.tsx`, plus its lock file |
 | `part-3-content-kit` | All six Content Kit atoms installed with shadcn, with the fixes the install needs, and the Badge merged into the Content Kit files |
 | `part-4-folders` | The Badge moved into the Content Kit layout (`src/components/atoms/<name>/`), plus a new Card atom with a slot |
+| `part-5-skills` | A separate branch from `part-1-starter`: the Badge an AI agent built from the starter's atoms skills, for comparison with part 2. It is not on the path from part 1 to part 4 |
 
 More tags are added as the series goes on: installing Content Kit atoms, organizing
 atoms in folders, and using AI skills.
