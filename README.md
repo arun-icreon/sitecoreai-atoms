@@ -26,9 +26,6 @@ git checkout part-2-badge
 | `part-6-components` | Part 4 plus a normal Next.js component, `src/components/teaser/Teaser.tsx`, that renders the Badge atom and reads its tone with the atom's own schema |
 | `part-7-theming` | Part 6 plus `theming: { mode: 'site' }` in `sitecore.config.ts`, which turns on the site theme stylesheet and the `sc-ds-theme` body class |
 
-More tags are added as the series goes on: installing Content Kit atoms, organizing
-atoms in folders, and using AI skills.
-
 ## Run it
 
 ```
