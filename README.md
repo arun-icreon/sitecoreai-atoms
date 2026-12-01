@@ -1,7 +1,7 @@
 # Design Studio atoms: companion repo
 
 Code for the blog series **Design Studio atoms in SitecoreAI** on
-[kayee.nl](https://www.kayee.nl/en/blog/design-studio-atoms-in-sitecoreai-part-1-what-they-are-and-how-building-components-changes),
+[kayee.nl/en/blog](https://www.kayee.nl/en/blog),
 built on the
 Content SDK Next.js App Router starter (`npx create-content-sdk-app@beta.atoms`).
 
